@@ -1,4 +1,4 @@
-```
+```text
 Source files
   |
   | parsing (directory parsing/)
