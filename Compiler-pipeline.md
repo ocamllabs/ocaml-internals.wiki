@@ -1,7 +1,7 @@
-```text
+<pre>
 Source files
   |
-  | parsing (directory parsing/)
+  | parsing (directory <a href="https://github.com/ocaml/ocaml/tree/trunk/parsing">parsing/</a>)
   |
   v
 untyped parse tree (file parsing/parsetree.mli)
@@ -25,4 +25,4 @@ the "lambda" intermediate language (file bytecomp/lambda.mli)
   | (directory asmcomp/)
   v
 native executable
-```
+</pre>
