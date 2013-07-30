@@ -1,47 +1,47 @@
-## asmcomp
+## [asmcomp](https://github.com/ocaml/ocaml/tree/trunk/asmcomp)
 native-code compiler and linker
 
-## asmrun
+## [asmrun](https://github.com/ocaml/ocaml/tree/trunk/asmrun)
 native-code runtime library
 
-## boot
+## [boot](https://github.com/ocaml/ocaml/tree/trunk/boot)
 bootstrap compiler
 
-## build
+## [build](https://github.com/ocaml/ocaml/tree/trunk/build)
 
-## bytecomp
+## [bytecomp](https://github.com/ocaml/ocaml/tree/trunk/bytecomp)
 bytecode compiler and linker
 
-## byterun
+## [byterun](https://github.com/ocaml/ocaml/tree/trunk/byterun)
 bytecode interpreter and runtime system
 
-## camlp4
+## [camlp4](https://github.com/ocaml/ocaml/tree/trunk/camlp4)
 the Camlp4 preprocessor
 
-## config
+## [config](https://github.com/ocaml/ocaml/tree/trunk/config)
 autoconfiguration stuff
 
-## debugger
+## [debugger](https://github.com/ocaml/ocaml/tree/trunk/debugger)
 source-level replay debugger 
 
-## driver
+## [driver](https://github.com/ocaml/ocaml/tree/trunk/driver)
 driver code for the compilers
 
-## lex
+## [lex](https://github.com/ocaml/ocaml/tree/trunk/lex)
 lexer generator
 
-## man
+## [man](https://github.com/ocaml/ocaml/tree/trunk/man)
 manpages
 
-## ocamlbuild
+## [ocamlbuild](https://github.com/ocaml/ocaml/tree/trunk/ocamlbuild)
 
-## ocamldoc
+## [ocamldoc](https://github.com/ocaml/ocaml/tree/trunk/ocamldoc)
 documentation generator
 
-## otherlibs
+## [otherlibs](https://github.com/ocaml/ocaml/tree/trunk/otherlibs)
 several external libraries
 
-## parsing
+## [parsing](https://github.com/ocaml/ocaml/tree/trunk/parsing)
 syntax analysis
 * asttypes.mli : Utility types for the parse tree and typed parse tree
 * lexer.ml(l/i): The lexer
@@ -54,16 +54,16 @@ syntax analysis
 * printast.ml(i): Debug printer for the parsetree
 * syntaxerr.ml(i): Type and printer for syntax errors
 
-## stdlib
+## [stdlib](https://github.com/ocaml/ocaml/tree/trunk/stdlib)
 standard library
 
-## tools
+## [tools](https://github.com/ocaml/ocaml/tree/trunk/tools)
 various utilities
 
-## toplevel
+## [toplevel](https://github.com/ocaml/ocaml/tree/trunk/toplevel)
 interactive system 
 
-## typing
+## [typing](https://github.com/ocaml/ocaml/tree/trunk/typing)
 typechecking
 
 * annot.mli: Output ".annot" files
@@ -99,8 +99,8 @@ typechecking
 * types.ml(i): The types
 * typetexp.ml(i): Type-checking of type expressions
 
-## utils
+## [utils](https://github.com/ocaml/ocaml/tree/trunk/utils)
 utility libraries 
 
-## yacc
+## [yacc](https://github.com/ocaml/ocaml/tree/trunk/yacc)
 parser generator 
