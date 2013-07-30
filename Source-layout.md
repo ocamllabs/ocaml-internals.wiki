@@ -87,17 +87,17 @@ typechecking
 * primitive.ml(i): Operations on primitive (external) values
 * printtyped.ml(i): Debug printer for the typed tree
 * printtyp.ml(i): Pretty printer for types
-* stypes.ml(i): 
-* subst.ml(i): 
-* typeclass.ml(i): 
-* typecore.ml(i): 
-* typedecl.ml(i): 
-* typedtreeIter.ml(i): 
-* typedtreeMap.ml(i): 
-* typedtree.ml(i): 
-* typemod.ml(i): 
-* types.ml(i): 
-* typetexp.ml(i): 
+* stypes.ml(i): Recording and dumping (partial) type information for ".annot" files
+* subst.ml(i): Path substitutions 
+* typeclass.ml(i): Type-checking of classes
+* typecore.ml(i): Type-checking of expressions and patterns
+* typedecl.ml(i): Type-checking of declarations
+* typedtreeIter.ml(i): Iterator functor for the typed tree
+* typedtreeMap.ml(i): Map functor for the typed tree 
+* typedtree.ml(i): The typed tree
+* typemod.ml(i): Type-checking of modules
+* types.ml(i): The types
+* typetexp.ml(i): Type-checking of type expressions
 
 ## utils
 utility libraries 
