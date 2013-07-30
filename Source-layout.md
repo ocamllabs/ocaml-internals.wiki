@@ -1,58 +1,42 @@
 ## asmcomp
+native-code compiler and linker
 ## asmrun
+native-code runtime library
 ## boot
-It contains ocamlc, ocamlrun, etc for building a new ocamlc from source.
+bootstrap compiler
 ## build
 ## bytecomp
-
-lambda.ml defines the lambda intermediate language.
-
-This is the place that translates core-expression to lambda
+bytecode compiler and linker
 ## byterun
+bytecode interpreter and runtime system
 ## camlp4
+the Camlp4 preprocessor
 ## config
+autoconfiguration stuff
 ## debugger
+source-level replay debugger 
 ## driver
+driver code for the compilers
 ## lex
+lexer generator
 ## man
-## stdlib
+manpages
 ## ocamlbuild
 ## ocamldoc
+documentation generator
 ## otherlibs
+several external libraries
 ## parsing
-
-add key words to lexer.mll
-
-add token to parser.mly
-
-add new data type to parsetree.mli
-
-and pretty print for new data type to printast.ml
+syntax analysis
+## stdlib
+standard library
 ## tools
+various utilities
 ## toplevel
-
-add new flag to topmain.ml and opttopmain.ml
+interactive system 
 ## typing
-
-Location.t is dropped after type inference/checking.
-
-includemod.ml checks subtyping relation between inferred type and declared type
-
-type_expect in typecore.ml does the type checking
-
-type_exp in typecore.ml does the type inference
-
-types.ml contains representation of types and declarations
-
-typedtree.ml and typedtree.mli define core-expression
-
-subst.ml renames bound ident in signature
-
-unused_var.ml is called by ???
+typechecking
 ## utils
-
-add new flag to clflags.ml clflags.mli
-
-## win32caml
-
+utility libraries 
 ## yacc
+parser generator 
