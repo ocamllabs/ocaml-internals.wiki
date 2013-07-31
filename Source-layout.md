@@ -1,48 +1,51 @@
-## [asmcomp](https://github.com/ocaml/ocaml/tree/trunk/asmcomp)
-native-code compiler and linker
+## Details
 
-## [asmrun](https://github.com/ocaml/ocaml/tree/trunk/asmrun)
-native-code runtime library
+### [asmcomp](https://github.com/ocaml/ocaml/tree/trunk/asmcomp)
+Native-code compiler and linker
 
-## [boot](https://github.com/ocaml/ocaml/tree/trunk/boot)
-bootstrap compiler
+### [asmrun](https://github.com/ocaml/ocaml/tree/trunk/asmrun)
+Native-code runtime library
 
-## [build](https://github.com/ocaml/ocaml/tree/trunk/build)
+### [boot](https://github.com/ocaml/ocaml/tree/trunk/boot)
+Bootstrap compiler
 
-## [bytecomp](https://github.com/ocaml/ocaml/tree/trunk/bytecomp)
-bytecode compiler and linker
+### [build](https://github.com/ocaml/ocaml/tree/trunk/build)
 
-## [byterun](https://github.com/ocaml/ocaml/tree/trunk/byterun)
-bytecode interpreter and runtime system
+### [bytecomp](https://github.com/ocaml/ocaml/tree/trunk/bytecomp)
+Bytecode compiler and linker
 
-## [camlp4](https://github.com/ocaml/ocaml/tree/trunk/camlp4)
-the Camlp4 preprocessor
+### [byterun](https://github.com/ocaml/ocaml/tree/trunk/byterun)
+Bytecode interpreter and runtime system
 
-## [config](https://github.com/ocaml/ocaml/tree/trunk/config)
-autoconfiguration stuff
+### [camlp4](https://github.com/ocaml/ocaml/tree/trunk/camlp4)
+The Camlp4 preprocessor
 
-## [debugger](https://github.com/ocaml/ocaml/tree/trunk/debugger)
-source-level replay debugger 
+### [config](https://github.com/ocaml/ocaml/tree/trunk/config)
+Autoconfiguration stuff
 
-## [driver](https://github.com/ocaml/ocaml/tree/trunk/driver)
-driver code for the compilers
+### [debugger](https://github.com/ocaml/ocaml/tree/trunk/debugger)
+Source-level replay debugger 
 
-## [lex](https://github.com/ocaml/ocaml/tree/trunk/lex)
-lexer generator
+### [driver](https://github.com/ocaml/ocaml/tree/trunk/driver)
+Driver code for the compilers
 
-## [man](https://github.com/ocaml/ocaml/tree/trunk/man)
-manpages
+### [lex](https://github.com/ocaml/ocaml/tree/trunk/lex)
+Lexer generator
 
-## [ocamlbuild](https://github.com/ocaml/ocaml/tree/trunk/ocamlbuild)
+### [man](https://github.com/ocaml/ocaml/tree/trunk/man)
+Man pages
 
-## [ocamldoc](https://github.com/ocaml/ocaml/tree/trunk/ocamldoc)
-documentation generator
+### [ocamlbuild](https://github.com/ocaml/ocaml/tree/trunk/ocamlbuild)
+The OCamlBuild build system
 
-## [otherlibs](https://github.com/ocaml/ocaml/tree/trunk/otherlibs)
-several external libraries
+### [ocamldoc](https://github.com/ocaml/ocaml/tree/trunk/ocamldoc)
+Documentation generator
 
-## [parsing](https://github.com/ocaml/ocaml/tree/trunk/parsing)
-syntax analysis
+### [otherlibs](https://github.com/ocaml/ocaml/tree/trunk/otherlibs)
+Several external libraries
+
+### [parsing](https://github.com/ocaml/ocaml/tree/trunk/parsing)
+Syntax analysis
 * [asttypes.mli](https://github.com/ocaml/ocaml/tree/trunk/parsing/asttypes.mli): Utility types for the parse tree and typed parse tree
 * [lexer.mll](https://github.com/ocaml/ocaml/tree/trunk/parsing/lexer.mll) / [lexer.mli](https://github.com/ocaml/ocaml/tree/trunk/parsing/lexer.mli): The lexer
 * [location.ml](https://github.com/ocaml/ocaml/tree/trunk/parsing/location.ml) / [location.mli](https://github.com/ocaml/ocaml/tree/trunk/parsing/location.mli): The location type and utilities
@@ -54,17 +57,17 @@ syntax analysis
 * [printast.ml](https://github.com/ocaml/ocaml/tree/trunk/parsing/printast.ml) / [printast.mli](https://github.com/ocaml/ocaml/tree/trunk/parsing/printast.mli): Debug printer for the parsetree
 * [syntaxerr.ml](https://github.com/ocaml/ocaml/tree/trunk/parsing/syntaxerr.ml) / [syntaxerr.mli](https://github.com/ocaml/ocaml/tree/trunk/parsing/syntaxerr.mli): Type and printer for syntax errors
 
-## [stdlib](https://github.com/ocaml/ocaml/tree/trunk/stdlib)
-standard library
+### [stdlib](https://github.com/ocaml/ocaml/tree/trunk/stdlib)
+Standard library
 
-## [tools](https://github.com/ocaml/ocaml/tree/trunk/tools)
-various utilities
+### [tools](https://github.com/ocaml/ocaml/tree/trunk/tools)
+Various utilities
 
-## [toplevel](https://github.com/ocaml/ocaml/tree/trunk/toplevel)
-interactive system 
+### [toplevel](https://github.com/ocaml/ocaml/tree/trunk/toplevel)
+Interactive system 
 
-## [typing](https://github.com/ocaml/ocaml/tree/trunk/typing)
-typechecking
+### [typing](https://github.com/ocaml/ocaml/tree/trunk/typing)
+Typechecking
 
 * [annot.mli](https://github.com/ocaml/ocaml/tree/trunk/typing/annot.mli): Output ".annot" files
 * [btype.ml](https://github.com/ocaml/ocaml/tree/trunk/typing/btype.ml) / [btype.mli](https://github.com/ocaml/ocaml/tree/trunk/typing/btype.mli): Basic operations on core types
@@ -99,8 +102,8 @@ typechecking
 * [types.ml](https://github.com/ocaml/ocaml/tree/trunk/typing/types.ml) / [types.mli](https://github.com/ocaml/ocaml/tree/trunk/typing/types.mli): The types
 * [typetexp.ml](https://github.com/ocaml/ocaml/tree/trunk/typing/typetexp.ml) / [typetexp.mli](https://github.com/ocaml/ocaml/tree/trunk/typing/typetexp.mli): Type-checking of type expressions
 
-## [utils](https://github.com/ocaml/ocaml/tree/trunk/utils)
-utility libraries 
+### [utils](https://github.com/ocaml/ocaml/tree/trunk/utils)
+Utility libraries 
 
-## [yacc](https://github.com/ocaml/ocaml/tree/trunk/yacc)
-parser generator 
+### [yacc](https://github.com/ocaml/ocaml/tree/trunk/yacc)
+Parser generator 
