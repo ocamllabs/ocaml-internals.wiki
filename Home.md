@@ -8,7 +8,7 @@ Welcome to the ocaml-internals wiki!
 ### [[The Parse Tree (AST)]]
 ### [[The Typed Tree]]
 ### [[Lambda]]
-### [[ULambda]]
+### [[CLambda]]
 #### [[Inlining]]
 ### [[C--]]
 ### [[Mach instructions]]
