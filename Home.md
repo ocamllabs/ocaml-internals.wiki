@@ -14,4 +14,7 @@ Welcome to the ocaml-internals wiki!
 #### [[Linearized instructions]]
 #### [[Architecture-specific code]]
 
-### [[ Compiler Pipeline ]]
+### [[ Compiler Pipelines ]]
+
+#### [[Bytecode compiler pipeline]]
+#### [[Native compiler pipeline]]
