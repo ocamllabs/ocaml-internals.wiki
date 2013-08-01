@@ -2,16 +2,16 @@ Welcome to the ocaml-internals wiki!
 
 ### [[Source Layout]]
 
-### Code representations
+### [[Code representations]]
 
 #### Source code
-#### The Parse Tree (AST)
-#### The Typed Tree
-#### Lambda
-#### ULambda
-#### C--
-#### Mach instructions
-#### Linearized instructions
-#### Architecture-specific code
+#### [[The Parse Tree (AST)]]
+#### [[The Typed Tree]]
+#### [[Lambda]]
+#### [[ULambda]]
+#### [[C--]]
+#### [[Mach instructions]]
+#### [[Linearized instructions]]
+#### [[Architecture-specific code]]
 
 ### [[ Compiler Pipeline ]]
