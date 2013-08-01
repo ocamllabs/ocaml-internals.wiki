@@ -4,7 +4,7 @@ Welcome to the ocaml-internals wiki!
 
 ### [[Code representations]]
 
-#### Source code
+#### [[Source code]]
 #### [[The Parse Tree (AST)]]
 #### [[The Typed Tree]]
 #### [[Lambda]]
