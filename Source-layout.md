@@ -12,21 +12,6 @@
 ├── build
 ├── bytecomp
 ├── byterun
-├── camlp4
-│   ├── boot
-│   ├── build
-│   ├── Camlp4
-│   │   ├── Printers
-│   │   └── Struct
-│   │       └── Grammar
-│   ├── Camlp4Filters
-│   ├── Camlp4Parsers
-│   ├── Camlp4Printers
-│   ├── Camlp4Top
-│   ├── examples
-│   ├── man
-│   ├── test
-│   └── unmaintained
 ├── compilerlibs
 ├── config
 ├── debugger
@@ -41,7 +26,6 @@
 │   ├── bigarray
 │   ├── dynlink
 │   ├── graph
-│   ├── labltk
 │   ├── num
 │   ├── str
 │   ├── systhreads
@@ -77,9 +61,6 @@ Bytecode compiler and linker
 
 ### [byterun](https://github.com/ocaml/ocaml/tree/trunk/byterun)
 Bytecode interpreter and runtime system
-
-### [camlp4](https://github.com/ocaml/ocaml/tree/trunk/camlp4)
-The Camlp4 preprocessor
 
 ### [config](https://github.com/ocaml/ocaml/tree/trunk/config)
 Autoconfiguration stuff
