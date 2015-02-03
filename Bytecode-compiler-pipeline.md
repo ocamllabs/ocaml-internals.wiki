@@ -1,0 +1,11 @@
+The Bytecode compiler translates Lambda AST to a simple stack-based bytecode to be run by the Bytecode Runtime.
+
+It's highly instructive to observe both the compilation stage (bytecomp/bytegen.ml) and the runtime stage (byterun/interp.c).
+
+The Bytecode consists of the following instructions (to be found in bytecomp/instruct.ml). Many of the instructions have shortened common variants for a certain number of arguments, allowing for better performance than popping the argument off the stack.
+
+* Kacc/ACC: load the accumulator from a location on the stack (shortcuts exist up to ACC7).
+* Kconst/CONST: a constant number. Shortcuts for numbers 1-3.
+* Kpush/PUSH: push the accumulator onto the stack, decrementing the stack pointer.
+  * Shortcuts exist for PUSHACC_(1-7), allowing to push and load the accumulator in one instruction.
+* Kapply/APPLY: apply a function. The accumulator serves as the new PC as well as the environment.
