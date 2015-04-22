@@ -4,6 +4,7 @@ The Bytecode compiler translates Lambda AST to a simple stack-based bytecode to 
 The bytecode compiler starts with its driver, which has functions for dealing with either compiling an **interface** or an **implementation**.
 
 ### Implementation Compilation
+* An initial environment is constructed via a call to Compmisc.initial_env.
 * Many print_if calls are used to print out stages of the pipeline as requested.
 * The [[Parsing Driver]] (PParse.parse_implementation) is called to parse the file to AST.
 * Typing information is added to the AST by Typemod.type_implementation
