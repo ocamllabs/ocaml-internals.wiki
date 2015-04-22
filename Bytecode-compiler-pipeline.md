@@ -1,4 +1,4 @@
-The Bytecode compiler translates Lambda AST to a simple stack-based bytecode to be run by the Bytecode Runtime.
+The Bytecode compiler translates OCaml source code to a simple stack-based bytecode to be run by the Bytecode Runtime.
 
 ## Compilation Driver(driver/compile.ml)
 The bytecode compiler starts with its driver, which has functions for dealing with either compiling an **interface** or an **implementation**.
