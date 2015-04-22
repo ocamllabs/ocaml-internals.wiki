@@ -1,9 +1,9 @@
 The Bytecode compiler translates Lambda AST to a simple stack-based bytecode to be run by the Bytecode Runtime.
 
-# Compilation Driver(driver/compile.ml)
+## Compilation Driver(driver/compile.ml)
 The bytecode compiler starts with its driver, which has functions for dealing with either compiling an **interface** or an **implementation**.
 
-## Implementation Compilation
+### Implementation Compilation
 * Many print_if calls are used to print out stages of the pipeline as requested.
 * There are 2 possible modes of operation:
 * A request to dump a type .annot file calls Pparse.parse_implementation and then Typemod.type_implementation.
@@ -14,7 +14,7 @@ The bytecode compiler starts with its driver, which has functions for dealing wi
 * The Lambda AST is compiled to the interpreter bytecode AST by calling Bytegen.compile_implementation
 * Emitcode.to_file is called to convert the bytecode AST to real bytecode.
 
-# Bytecode AST
+## Bytecode AST
 The Bytecode consists of the following instructions (to be found in bytecomp/instruct.ml). Many of the instructions have shortened common variants for a certain number of arguments and for combining instructions together, allowing for better performance, since less memory needs to be read.
 
 * Kacc/ACC: load the accumulator from a location on the stack (shortcuts exist up to ACC7).
