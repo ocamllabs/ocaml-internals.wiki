@@ -5,7 +5,7 @@ The bytecode compiler starts with its driver, which has functions for dealing wi
 
 ### Implementation Compilation
 * Many print_if calls are used to print out stages of the pipeline as requested.
-* PParse.parse_implementation is called to parse the file to AST.
+* The [[Parsing Driver]] (PParse.parse_implementation) is called to parse the file to AST.
 * Typing information is added to the AST by Typemod.type_implementation
 * The typed AST is then translated to the Lambda AST via Translmod.transl_implementation
 * It is simplified down by Simplif.simplify_lambda
