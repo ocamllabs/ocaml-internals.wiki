@@ -5,7 +5,7 @@ The bytecode compiler starts with its driver, which has functions for dealing wi
 
 ### Implementation Compilation
 * We call drive/compmisc.ml:init_path, which sets the path in [[Config|Config Module]].load_path based on environment variables and parameters (such as '-I'). It also resets the cache in the environment via [[Env|Env Module]].reset_cache.
-* We set the unit name in the [[Env Module]] to the current module. 
+* We set current_unit in the [[Env Module]] to the current module. 
 * We initialize the environment via a call to Compmisc.initial_env.
 * Many print_if calls are used to print out stages of the pipeline as requested.
 * The [[Parsing Driver]] (PParse.parse_implementation) is called to parse the file to AST.
