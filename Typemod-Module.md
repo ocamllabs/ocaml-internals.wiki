@@ -16,3 +16,12 @@ The Typemod module is the entry point into the compiler's type system. It is in 
     * We save the signature into a .cmi file using [[Env|Env Module]].save_signature
     * We save the .cmt file as above.
 * In case we encountered an exception, we save a partial type into a .cmt file using [[Cmt_format|Cmt_format Module]].save_cmt.
+
+## type_structure
+* A structure is the highest level entity in an OCaml file, as specified in the [[Parsetree Module]]. Modules can contain structures, which are all the inner elements of the module.
+* If we're asked to generate annotations, we save the location of every member in the structure using [[Stypes|Stypes Module]].record_phrase.
+* We enter and leave a new scope for warnings using [[Typetexp|Typetexp Module]].warning_enter_scope and warning_leave_scope.
+* We add to the saved types in the [[Cmt_format Module]] using get_saved_types and set_saved_types.
+* For every member of the structure
+    * We call [[Ctype|Ctype Module]].init_def with the current time from the [[Ident Module]]. This will be used as part of the scope limitation in the typing process.
+    * We type the structure item, adding its description to the saved types in the [[Cmt_format Module]].
