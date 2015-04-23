@@ -19,11 +19,27 @@ The Typemod module is the entry point into the compiler's type system. It is in 
 
 ## type_structure
 * A structure is the highest level entity in an OCaml file, as specified in the [[Parsetree Module]]. Modules can contain structures, which are all the inner elements of the module.
+* We create sets of type_names, module_names, and module type names, to prevent repeat name instances.
 * If we're asked to generate annotations, we save the location of every member in the structure using [[Stypes|Stypes Module]].record_phrase.
 * We enter and leave a new scope for warnings using [[Typetexp|Typetexp Module]].warning_enter_scope and warning_leave_scope.
 * We add to the saved types in the [[Cmt_format Module]] using get_saved_types and set_saved_types.
 * For every member of the structure
     * We call [[Ctype|Ctype Module]].init_def with the current time from the [[Ident Module]]. This will be used as part of the scope limitation in the typing process.
     * We type the structure item, adding its description to the saved types in the [[Cmt_format Module]].
+    * We get the typed AST, the items signature if any, and the new environment.
     * If the item is a Pstr_eval, it's a toplevel expression. We call [[Typecore||Typecore Module]].type_expression on it, returning Tstr_eval of the result.
     * A Pstr_value (value) gets its scope ([[Location|Location Module]].t) determined, and is passed on to [[Typecore|Typecore Module]].type_binding, to return a Tstr_value. We also add the signature of the value, which consists of the let-bound identifiers as looked up in the new environment.
+    * A Pstr_primitive (primitive operation) is already well known by the type system. All we need is to extract the primitive and its signature using [[Typedecl|Typedecl Module]].transl_value_decl.
+    * A Pstr_type (type declaration) is first checked to make sure it doesn't overlap with an existing type using the type_names set.
+    * We call [[Transdecl|Transdecl Module]].transl_type_decl to translate the type declaration to Tstr_type and return the new environment. To produce the signature, we use the map_rec'' function to add Trec_not, Trec_first and Trec_next markers to every part of the signature (row types are automatically not recursive).
+        * To return the new environment we call enrich_type_decls giving it the [[Path|Path Module]].t, the old environment, and the new environment. This function adds to the environment the type declaration under the current path, if such a path exists.
+        * If a path exists, we also call [[Mtype|Mtype Module]].enrich_typedecl to try and find the type manifest (approximation) of the new type(s). If no manifest exists for a type, enrich_typedecl tries to find an existing type with the same path, and to create a type variable with this path using [[Btype|Btype Module]].newgenty.
+    * A Pstr_typext (type extension, or t += ...) is sent to [[Typedecl|Typedecl Module]].transl_type_extension. The signature gets type extension flags via map_ext.
+    * A Pstr_exception is sent to [[Typedecl|Typedecl Module]].transl_exception.
+    * For a Pstr_module
+        * First checks for duplicate names in the module_names set.
+        * Calls type_module on the AST.
+        * We call enrich_module_type, which, in the presence of a [[Path|Path Module]].t, calls [[Mtype|Mtype Module]].enrich_modtype, which recursively enriches types in each submodule, creating their paths.
+        * We call [[Env|Env Module]].enter_module_declaration. This function creates an [[Ident|Ident Module]].t for the module, which adds the module to the modules table.
+    
+
