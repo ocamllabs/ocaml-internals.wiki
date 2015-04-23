@@ -14,8 +14,7 @@ The Env module contains a global environment used by the compiler. EnvTbl.t is a
 * functor_args: set of identifiers.
 * summary: summary.
 * local_constraints: bool.
-* gadt_instances: list of int * [[TypeSet|TypeSet Module]].t
-* flags: int
+* gadt_instances: list of (int * set of [[Type|Type Modules]].type_exprs)
 
 
 ## Members
