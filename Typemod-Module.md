@@ -25,3 +25,5 @@ The Typemod module is the entry point into the compiler's type system. It is in 
 * For every member of the structure
     * We call [[Ctype|Ctype Module]].init_def with the current time from the [[Ident Module]]. This will be used as part of the scope limitation in the typing process.
     * We type the structure item, adding its description to the saved types in the [[Cmt_format Module]].
+    * If the item is a Pstr_eval, it's a toplevel expression. We call [[Typecore||Typecore Module]].type_expression on it, returning Tstr_eval of the result.
+    * A Pstr_value (value) gets its scope ([[Location|Location Module]].t) determined, and is passed on to [[Typecore|Typecore Module]].type_binding, to return a Tstr_value. We also add the signature of the value, which consists of the let-bound identifiers as looked up in the new environment.
