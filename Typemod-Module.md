@@ -37,9 +37,17 @@ The Typemod module is the entry point into the compiler's type system. It is in 
     * A Pstr_typext (type extension, or t += ...) is sent to [[Typedecl|Typedecl Module]].transl_type_extension. The signature gets type extension flags via map_ext.
     * A Pstr_exception is sent to [[Typedecl|Typedecl Module]].transl_exception.
     * For a Pstr_module
-        * First checks for duplicate names in the module_names set.
+        * We first check for duplicate names in the module_names set.
         * Calls type_module on the AST.
         * We call enrich_module_type, which, in the presence of a [[Path|Path Module]].t, calls [[Mtype|Mtype Module]].enrich_modtype, which recursively enriches types in each submodule, creating their paths.
         * We call [[Env|Env Module]].enter_module_declaration. This function creates an [[Ident|Ident Module]].t for the module, which adds the module to the modules table.
+    * For a Pstr_recmodule (recursive modules)
+        * We check that each module is constrained by a type.
+        * We check that the names of the modules don't conflict with an existing module in the module_names set.
+        * We call transl_recmodule_modtypes on each module to get declarations for the modules. The declarations are used in signatures.
+        * type_module is called on each module, as well as enrich_module_type.
+        * We add each module declaration to the environment using [[Env|Env Module]].add_module_declaration.
+        * check_recmodule_inclusion is run on the new bindings.
+        * We add recursive variants (Trec_first, Trec_next) to each module binding using map_rec.
     
 
