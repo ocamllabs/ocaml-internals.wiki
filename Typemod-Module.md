@@ -42,12 +42,22 @@ The Typemod module is the entry point into the compiler's type system. It is in 
         * We call enrich_module_type, which, in the presence of a [[Path|Path Module]].t, calls [[Mtype|Mtype Module]].enrich_modtype, which recursively enriches types in each submodule, creating their paths.
         * We call [[Env|Env Module]].enter_module_declaration. This function creates an [[Ident|Ident Module]].t for the module, which adds the module to the modules table.
     * For a Pstr_recmodule (recursive modules)
-        * We check that each module is constrained by a type.
+        * We check that each module is constrained by a module type. This is a requirement for recursive modules.
         * We check that the names of the modules don't conflict with an existing module in the module_names set.
         * We call transl_recmodule_modtypes on each module to get declarations for the modules. The declarations are used in signatures.
         * type_module is called on each module, as well as enrich_module_type.
         * We add each module declaration to the environment using [[Env|Env Module]].add_module_declaration.
         * check_recmodule_inclusion is run on the new bindings.
         * We add recursive variants (Trec_first, Trec_next) to each module binding using map_rec.
+
+## transl_recmodule_modtypes
+* We create ids using [[Ident|Ident Module]].create for each module name.
+* For each id, we create a dummy module type with name "#recmod#", and add it to an approximate environment via [[Env|Env Module]].add_module, which calls add_module_declaration.
+* Call approx_modtype on each id,declaration pair, creating an approximate type.
+* Create an initial environment using these approximate types.
+* Call transition on this environment, and create a second environment from this.
+* Call check_recmod_typedecls
+
+
     
 
