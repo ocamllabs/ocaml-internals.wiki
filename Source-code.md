@@ -9,7 +9,7 @@ These are OCaml interface files. If I want to create a module called `Category` 
 These are lexer files for tokenising a `.ml` or `.mli` file.
 
 ### `.mly`
-These are `ocamlyacc` or `Menhir` files for parsing a grammar.
+These are `ocamlyacc` or `Menhir` files for specifying a grammar for which to generate a parser.
 
 ### `.ml4*`
 These are non-standard ways of extending syntax. A more recent development, [`ppx`](https://github.com/alainfrisch/ppx_tools) can be used for syntax extensions now.
