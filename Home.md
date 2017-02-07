@@ -1,5 +1,7 @@
 Welcome to the ocaml-internals wiki!
 
+Feel free to contribute or highlight any issues.
+
 ## [[Source Layout]]
 
 ## [[Code representations]]
